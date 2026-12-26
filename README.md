@@ -1,4 +1,4 @@
-![bee-17: creo apps y webs para problemas reales](portada.png)
+![Villa navideña de noche: un camino entre casitas de Python, JavaScript, React, Kotlin, HTML, CSS, Apps y Git, con un gatito gris al piano, una pareja saludando y Santa en su trineo](villa-navidad.webp)
 
 ¡Hola! 🐝 Estudio Desarrollo de Software y me gusta crear cosas que de verdad usaría.
 

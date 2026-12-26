@@ -12,7 +12,9 @@ Pasa, que afuera está nevando ♡<br>Soy **bee-17**, estudio Desarrollo de Soft
 
 </div>
 
-## ♪ Melotopia ₍^. .^₎⟆
+<img src="guirnalda.webp" alt="" width="100%">
+
+<h3 align="center"><img src="titulo-melotopia.webp" alt="Melotopia" width="215"></h3>
 
 [![Melotopia con un arreglo de Noche de paz](https://raw.githubusercontent.com/bee-17/melotopia/main/docs/arreglo.png)](https://bee-17.github.io/melotopia/)
 
@@ -22,7 +24,11 @@ El gatito que toca el piano en la villa sale de aquí. Melotopia es mi app de Wi
 
 **[Probar la demo](https://bee-17.github.io/melotopia/)** · [Ver el proyecto](https://github.com/bee-17/melotopia) · [English](https://bee-17.github.io/melotopia/en/)
 
-## ✦ YaGo
+<sub>⋆ ¿Algo no te funciona o tienes una idea para Melotopia? [Cuéntamelo aquí](https://forms.gle/ws8mGVj6bJdcxaKa9)</sub>
+
+<img src="gatito-camina.webp" alt="" width="100%">
+
+<h3 align="center"><img src="titulo-yago.webp" alt="YaGo" width="158"></h3>
 
 ![Cuatro pantallas de YaGo: la entrada con Titi, la tómbola que elige un lugar, el chat que arma tu plan y el álbum de insignias](yago.webp)
 
@@ -34,7 +40,9 @@ El gatito que toca el piano en la villa sale de aquí. Melotopia es mi app de Wi
 
 <sub>⋆ El código de YaGo es privado por ahora, pero con gusto te cuento cómo está hecha ♡</sub>
 
-## ⌂ Las casitas de la villa
+<img src="guirnalda.webp" alt="" width="100%">
+
+<h3 align="center"><img src="titulo-casitas.webp" alt="Las casitas de la villa" width="342"></h3>
 
 | ⋆ Casita | ✧ Qué hago ahí |
 |:--|:--|
@@ -44,12 +52,18 @@ El gatito que toca el piano en la villa sale de aquí. Melotopia es mi app de Wi
 | **Kotlin** | Apps para Android, como YaGo |
 | **HTML y CSS** | Páginas con diseño propio, como la de Melotopia |
 
+<img src="gatito-camina.webp" alt="" width="100%">
+
 <div align="center">
 
-‧₊˚ ☾ ⋆ La villa de arriba también es código: la hice en 3D con three.js ⋆ ☾ ˚₊‧
+**˚₊‧ ♡ ¿Quieres escribirme? ♡ ‧₊˚**
 
-**¿Tienes una idea o algo no te funciona?** [Déjame un mensajito](https://forms.gle/ws8mGVj6bJdcxaKa9) ♡
+Para proyectos, ideas o solo para saludar:<br>**[Déjame un mensajito · Leave me a note](https://forms.gle/Mt98GQeuzUczXLnV8)**
 
-(˶ᵔ ᵕ ᵔ˶) ♡ gracias por pasar, vuelve cuando quieras
+(˶ᵔ ᵕ ᵔ˶) gracias por pasar, vuelve cuando quieras
+
+![La misma villa en pixel art, con la nieve cayendo](villa-navidad-pixel.webp)
+
+<sub>‧₊˚ ☾ ⋆ Las dos villas también son código: están hechas en 3D con three.js ⋆ ☾ ˚₊‧</sub>
 
 </div>

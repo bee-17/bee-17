@@ -28,6 +28,20 @@ El gatito que toca el piano en la villa sale de aquí. Melotopia es mi app de Wi
 
 <img src="gatito-camina.webp" alt="" width="100%">
 
+<h3 align="center"><img src="titulo-descargatito.webp" alt="Descargatito" width="250"></h3>
+
+[![Descargatito con tres descargas en la cola y un gatito naranja jugando con su ovillo](https://raw.githubusercontent.com/bee-17/descargatito/main/docs/app-es.png)](https://bee-17.github.io/descargatito/)
+
+Un gatito que cuida tus descargas. Descargatito es mi app de Windows para guardar y convertir **tus propios videos y audios**, o los que sean de uso libre, sin enredarte con programas raros.
+
+✧ Pones varios enlaces en cola y el ovillo rueda mientras avanzan<br>✧ Convierte a 8 formatos, como MP4, MP3 o WAV, y recorta solo el pedacito que quieres<br>✧ Recuerda lo que quedó pendiente si cierras la app<br>✧ Tiene tema claro y oscuro, en español y en inglés
+
+**[Probar la demo](https://bee-17.github.io/descargatito/)** · [Ver el proyecto](https://github.com/bee-17/descargatito) · [English](https://bee-17.github.io/descargatito/en/)
+
+<sub>⋆ ¿Algo no te funciona o tienes una idea para Descargatito? [Cuéntamelo aquí](https://forms.gle/dHQvcR6xyeLvorWt9)</sub>
+
+<img src="guirnalda.webp" alt="" width="100%">
+
 <h3 align="center"><img src="titulo-yago.webp" alt="YaGo" width="158"></h3>
 
 ![Cuatro pantallas de YaGo: la entrada con Titi, la tómbola que elige un lugar, el chat que arma tu plan y el álbum de insignias](yago.webp)
@@ -40,17 +54,31 @@ El gatito que toca el piano en la villa sale de aquí. Melotopia es mi app de Wi
 
 <sub>⋆ El código de YaGo es privado por ahora, pero con gusto te cuento cómo está hecha ♡</sub>
 
+<img src="gatito-camina.webp" alt="" width="100%">
+
+<h3 align="center"><img src="titulo-xdrop.webp" alt="XDrop" width="170"></h3>
+
+![Cuatro pantallas de XDrop: el resumen del negocio, la lista de productos, la cotización de una venta y el viaje de una caja, con los montos y productos ocultos](xdrop.webp)
+
+La app Android de una tiendita de figuras armables que llevo en pareja. La hice porque necesitábamos saber **cuánto costaba de verdad cada figura** y a cuánto venderla.
+
+✧ Calcula el costo real de cada producto, con envío y tipo de cambio<br>✧ Cotiza en plena feria y avisa si el precio deja ganancia<br>✧ Sigue el viaje de cada caja y te la muestra en 3D<br>✧ Lleva stock, ventas y reportes, y funciona sin internet
+
+`Kotlin` `Jetpack Compose` `Room` `Supabase`
+
+<sub>⋆ XDrop es de uso personal: su código es privado y los montos y productos de las capturas están ocultos ♡</sub>
+
 <img src="guirnalda.webp" alt="" width="100%">
 
 <h3 align="center"><img src="titulo-casitas.webp" alt="Las casitas de la villa" width="342"></h3>
 
 | ⋆ Casita | ✧ Qué hago ahí |
 |:--|:--|
-| **Python** | El motor de Melotopia: lee las canciones y las adapta a cada instrumento |
+| **Python** | Los motores de Melotopia y Descargatito: canciones, colas de descarga y conversión |
 | **JavaScript** | Pantallas interactivas, música en el navegador y escenas 3D |
 | **React** | El panel de administración de YaGo |
-| **Kotlin** | Apps para Android, como YaGo |
-| **HTML y CSS** | Páginas con diseño propio, como la de Melotopia |
+| **Kotlin** | Apps para Android, como YaGo y XDrop |
+| **HTML y CSS** | Páginas con diseño propio, como las de Melotopia y Descargatito |
 
 <img src="gatito-camina.webp" alt="" width="100%">
 

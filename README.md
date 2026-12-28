@@ -16,7 +16,7 @@ Pasa, que afuera está nevando ♡<br>Soy **bee-17**, estudio Desarrollo de Soft
 
 <h3 align="center"><img src="titulo-portafolio.webp" alt="Portafolio" width="215"></h3>
 
-[![Mi cuarto lila en 3D: el gatito al piano, yo saludando, la compu con Descargatito, el celular con YaGo y las cajas de XDrop](portafolio.webp)](https://bee-17.github.io/)
+[![Mi cuarto lila en 3D: el gatito al piano, yo saludando, la compu con Descargatito, la gatita Calicó en su caja, el celular con YaGo y las cajas de XDrop](portafolio.webp)](https://bee-17.github.io/)
 
 La villa es donde paseas, y este es **mi cuarto**. Cada cosita es un proyecto: tócala y te cuento cómo la hice.
 
@@ -52,6 +52,20 @@ Un gatito que cuida tus descargas. Descargatito es mi app de Windows para guarda
 
 <sub>⋆ ¿Algo no te funciona o tienes una idea para Descargatito? [Cuéntamelo aquí](https://forms.gle/dHQvcR6xyeLvorWt9)</sub>
 
+<img src="gatito-camina.webp" alt="" width="100%">
+
+<h3 align="center"><img src="titulo-convertigato.webp" alt="Convertigato" width="250"></h3>
+
+[![Convertigato con un PDF ya convertido a Word y la gatita Calicó asomada en su caja](https://raw.githubusercontent.com/bee-17/convertigato/main/docs/img/app-es.webp)](https://bee-17.github.io/convertigato/)
+
+Le das un archivo a **Calicó**, la gatita de la caja, y te lo devuelve como lo necesitas. Convertigato es mi app de Windows para documentos y fotos, y todo pasa en tu computadora: **no sube nada a internet**.
+
+✧ Pasa un PDF a un Word que sí puedes editar, y también a PowerPoint, Excel o texto<br>✧ Escanea una hoja desde una foto y quita fondos eligiendo objeto por objeto<br>✧ Tapa datos personales borrándolos de verdad del archivo<br>✧ Tiene recetas, que juntan varios pasos en un solo botón
+
+**[Probar las demos](https://bee-17.github.io/convertigato/)** · [Ver el proyecto](https://github.com/bee-17/convertigato) · [English](https://bee-17.github.io/convertigato/en/)
+
+<sub>⋆ La descarga llega más adelante ♡</sub>
+
 <img src="guirnalda.webp" alt="" width="100%">
 
 <h3 align="center"><img src="titulo-yago.webp" alt="YaGo" width="158"></h3>
@@ -86,11 +100,11 @@ La app Android de una tiendita de figuras armables que llevo en pareja. La hice 
 
 | ⋆ Casita | ✧ Qué hago ahí |
 |:--|:--|
-| **Python** | Los motores de Melotopia y Descargatito: canciones, colas de descarga y conversión |
+| **Python** | Los motores de Melotopia, Descargatito y Convertigato: canciones, descargas, documentos y fotos |
 | **JavaScript** | Pantallas interactivas, música en el navegador y escenas 3D |
 | **React** | El panel de administración de YaGo |
 | **Kotlin** | Apps para Android, como YaGo y XDrop |
-| **HTML y CSS** | Páginas con diseño propio, como las de Melotopia y Descargatito |
+| **HTML y CSS** | Páginas con diseño propio, como las de Melotopia, Descargatito y Convertigato |
 
 <img src="gatito-camina.webp" alt="" width="100%">
 

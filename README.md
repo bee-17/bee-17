@@ -14,6 +14,18 @@ Pasa, que afuera está nevando ♡<br>Soy **bee-17**, estudio Desarrollo de Soft
 
 <img src="guirnalda.webp" alt="" width="100%">
 
+<h3 align="center"><img src="titulo-portafolio.webp" alt="Portafolio" width="215"></h3>
+
+[![Mi cuarto lila en 3D: el gatito al piano, yo saludando, la compu con Descargatito, el celular con YaGo y las cajas de XDrop](portafolio.webp)](https://bee-17.github.io/)
+
+La villa es donde paseas, y este es **mi cuarto**. Cada cosita es un proyecto: tócala y te cuento cómo la hice.
+
+✧ Mis proyectos explicados a fondo, con demos para probar<br>✧ Mi panal de habilidades<br>✧ Lo que hice en la carrera, desde mi primer programa en consola<br>✧ Está en español y en inglés
+
+**[Entrar a mi cuarto](https://bee-17.github.io/)** · [English](https://bee-17.github.io/?l=en)
+
+<img src="gatito-camina.webp" alt="" width="100%">
+
 <h3 align="center"><img src="titulo-melotopia.webp" alt="Melotopia" width="215"></h3>
 
 [![Melotopia con un arreglo de Noche de paz](https://raw.githubusercontent.com/bee-17/melotopia/main/docs/arreglo.png)](https://bee-17.github.io/melotopia/)

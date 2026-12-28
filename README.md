@@ -62,9 +62,9 @@ Le das un archivo a **Calicó**, la gatita de la caja, y te lo devuelve como lo 
 
 ✧ Pasa un PDF a un Word que sí puedes editar, y también a PowerPoint, Excel o texto<br>✧ Escanea una hoja desde una foto y quita fondos eligiendo objeto por objeto<br>✧ Tapa datos personales borrándolos de verdad del archivo<br>✧ Tiene recetas, que juntan varios pasos en un solo botón
 
-**[Probar las demos](https://bee-17.github.io/convertigato/)** · [Ver el proyecto](https://github.com/bee-17/convertigato) · [English](https://bee-17.github.io/convertigato/en/)
+**[Descargar gratis](https://bee-17.github.io/convertigato/#download)** · [Probar las demos](https://bee-17.github.io/convertigato/) · [Ver el proyecto](https://github.com/bee-17/convertigato) · [English](https://bee-17.github.io/convertigato/en/)
 
-<sub>⋆ La descarga llega más adelante ♡</sub>
+<sub>⋆ ¿Algo no te funciona o tienes una idea para Convertigato? [Cuéntamelo aquí](https://forms.gle/Mt98GQeuzUczXLnV8)</sub>
 
 <img src="guirnalda.webp" alt="" width="100%">
 

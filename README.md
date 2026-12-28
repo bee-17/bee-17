@@ -64,7 +64,7 @@ Le das un archivo a **Calicó**, la gatita de la caja, y te lo devuelve como lo 
 
 **[Descargar gratis](https://bee-17.github.io/convertigato/#download)** · [Probar las demos](https://bee-17.github.io/convertigato/) · [Ver el proyecto](https://github.com/bee-17/convertigato) · [English](https://bee-17.github.io/convertigato/en/)
 
-<sub>⋆ ¿Algo no te funciona o tienes una idea para Convertigato? [Cuéntamelo aquí](https://forms.gle/Mt98GQeuzUczXLnV8)</sub>
+<sub>⋆ ¿Algo no te funciona o tienes una idea para Convertigato? [Cuéntamelo aquí](https://forms.gle/2DyTzfV9kDDiGjCM6)</sub>
 
 <img src="guirnalda.webp" alt="" width="100%">
 
